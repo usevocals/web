@@ -34,6 +34,9 @@ Less time searching for answers, a clearer view of every machine and technical k
 - 1M+ calls handled
 - Under 30 days to full integration
 
+## Memberships
+- Collaborating member of FEEDA (Federación Empresarial Española de Ascensores), the Spanish elevator industry federation: https://www.feeda.es
+
 ## Pages
 - [Home (English)](https://usevocals.com/)
 - [Home (Spanish)](https://usevocals.com/es/)
