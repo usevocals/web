@@ -172,7 +172,8 @@
      lead:t('Con el ascensor parado hay vecinos esperando. Vuestro técnico llama desde el hueco o el cuarto de máquinas, dice el código del display y Vocals le guía con los manuales de cada fabricante y cada maniobra.','With the elevator down, residents are waiting. Your technician calls from the shaft or the machine room, reads out the display code, and Vocals guides them with each manufacturer’s and each controller’s manuals.'),
      b:[t('Los códigos de cada fabricante y cada maniobra','Every manufacturer’s and controller’s codes'),t('El historial de cada aparato','Each unit’s history'),t('Fuera de horario, también atiende vuestra línea de emergencias','After hours, it also answers your emergency line')],
      q:t('Fallo de puerta en la planta dos. El display marca E-32.','Door fault on floor two. The display shows E-32.'),
-     a:t('E-32 es contacto de puerta. Revisa el enclavamiento de la planta dos.','E-32 is the door contact. Check the floor-two interlock.')},
+     a:t('E-32 es contacto de puerta. Revisa el enclavamiento de la planta dos.','E-32 is the door contact. Check the floor-two interlock.'),
+     soc:'<a class="hp-mdl-soc" href="https://www.feeda.es" target="_blank" rel="noopener"><small>'+t('Socio colaborador de','Collaborating member of')+'</small><img src="/partners/feeda.svg" alt="FEEDA, Federación Empresarial Española de Ascensores" width="517" height="100"></a>'},
    vending:{tag:t('Vending','Vending'),n:t('Operadores de vending','Vending operators'),
      lead:t('Una máquina parada es un cliente esperando. Vuestro técnico llama con la máquina delante y Vocals le guía con los manuales de los modelos de vuestro parque.','A machine that’s down is a customer waiting. Your technician calls with the machine in front of them, and Vocals guides them with the manuals for the models in your fleet.'),
      b:[t('Los manuales de cada modelo de vuestro parque','The manuals for every model in your fleet'),t('Lo que saben vuestros técnicos senior, también lo que no está escrito','What your senior technicians know, including what isn’t written down'),t('Para resolver en la visita, sin programar otra','To fix it on the visit, without booking another')],
@@ -202,7 +203,7 @@
   var d=document.createElement('dialog'); d.className='hp-mdl'; d.setAttribute('aria-label','Sector');
   d.innerHTML='<div class="hp-mdl-card"><button type="button" class="hp-mdl-x" aria-label="Cerrar">&times;</button>'+
     '<div class="hp-mdl-vis"><img alt=""><span class="hp-mdl-tag"></span><div class="hp-mdl-chat"><p class="hp-b hp-bq"><small>'+t('Técnico','Technician')+'</small><span class="q"></span></p><p class="hp-b hp-ba"><small>Vocals</small><span class="a"></span></p></div></div>'+
-    '<div class="hp-mdl-body"><h3></h3><p class="hp-mdl-lead"></p><ul></ul><div class="hp-mdl-ctas"><a class="hp-mdl-cal hp-mdl-go" href="javascript:void(0)">'+t('Agendar una llamada','Book a call')+'</a></div>'+
+    '<div class="hp-mdl-body"><h3></h3><p class="hp-mdl-lead"></p><ul></ul><div class="hp-mdl-socw"></div><div class="hp-mdl-ctas"><a class="hp-mdl-cal hp-mdl-go" href="javascript:void(0)">'+t('Agendar una llamada','Book a call')+'</a></div>'+
     '<div class="hp-mdl-nav"><button type="button" class="hp-mdl-p" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><span class="hp-mdl-pos"></span><button type="button" class="hp-mdl-n" aria-label="Siguiente"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button></div></div></div>';
   document.body.appendChild(d);
   var cur=0, q=function(s){return d.querySelector(s);};
@@ -212,6 +213,7 @@
     q('img').src=c.querySelector('img').getAttribute('src'); q('.hp-mdl-tag').innerHTML=s.tag;
     q('h3').innerHTML=s.n; q('.hp-mdl-lead').innerHTML=s.lead; q('ul').innerHTML=s.b.map(function(x){return '<li>'+x+'</li>';}).join('');
     q('.q').innerHTML=s.q; q('.a').innerHTML=s.a;
+    q('.hp-mdl-socw').innerHTML=s.soc||'';
     q('.hp-mdl-pos').textContent=(cur+1)+' / '+cards.length;
     [].forEach.call(d.querySelectorAll('.hp-b'),function(b,n){b.classList.remove('on');setTimeout(function(){b.classList.add('on');},250+n*700);});
   }

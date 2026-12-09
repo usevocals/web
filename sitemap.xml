@@ -110,13 +110,25 @@
   </url>
   <url>
     <loc>https://usevocals.com/es/blog/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://usevocals.com/blog/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usevocals.com/blog/ai-voice-agents-in-elevator-maintenance/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usevocals.com/es/blog/ia-de-voz-en-el-mantenimiento-de-ascensores/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -129,6 +141,18 @@
   <url>
     <loc>https://usevocals.com/es/blog/falta-de-tecnicos-de-mantenimiento/</loc>
     <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usevocals.com/blog/vocals-joins-gft-digital-innovation-lab/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usevocals.com/es/blog/vocals-en-el-gft-digital-innovation-lab/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
