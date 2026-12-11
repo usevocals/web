@@ -61,6 +61,9 @@ header.gd-top .gd-w{display:flex;align-items:center;justify-content:space-betwee
 .gd-meta .pill:before{content:"";width:22px;height:22px;border-radius:50%;background:var(--ink) url(/favicon-32.png) center/14px no-repeat}
 /* cuerpo */
 .gd-grid{display:grid;grid-template-columns:230px minmax(0,720px);gap:72px;padding:48px 0 40px;justify-content:start}
+.gd-grid.sin-toc{grid-template-columns:minmax(0,760px);gap:0;justify-content:center}
+.gd-grid.sin-toc .gd-toc{display:none}
+.gd-head.sin-toc .miga,.gd-head.sin-toc h1,.gd-head.sin-toc .gd-meta{max-width:760px;margin-left:auto;margin-right:auto}
 .gd-toc{position:sticky;top:100px;align-self:start}
 .gd-toc .k{font-family:'Spline Sans Mono',monospace;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin-bottom:14px}
 .gd-toc a{display:block;padding:7px 0 7px 14px;border-left:1.5px solid var(--rule-soft);font-size:13.5px;line-height:1.4;color:var(--dim);text-decoration:none;transition:color .2s,border-color .2s}
