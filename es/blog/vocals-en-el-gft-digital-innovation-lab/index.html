@@ -61,6 +61,9 @@ header.gd-top .gd-w{display:flex;align-items:center;justify-content:space-betwee
 .gd-meta .pill:before{content:"";width:22px;height:22px;border-radius:50%;background:var(--ink) url(/favicon-32.png) center/14px no-repeat}
 /* cuerpo */
 .gd-grid{display:grid;grid-template-columns:230px minmax(0,720px);gap:72px;padding:48px 0 40px;justify-content:start}
+.gd-grid.sin-toc{grid-template-columns:minmax(0,760px);gap:0;justify-content:center}
+.gd-grid.sin-toc .gd-toc{display:none}
+.gd-head.sin-toc .miga,.gd-head.sin-toc h1,.gd-head.sin-toc .gd-meta{max-width:760px;margin-left:auto;margin-right:auto}
 .gd-toc{position:sticky;top:100px;align-self:start}
 .gd-toc .k{font-family:'Spline Sans Mono',monospace;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin-bottom:14px}
 .gd-toc a{display:block;padding:7px 0 7px 14px;border-left:1.5px solid var(--rule-soft);font-size:13.5px;line-height:1.4;color:var(--dim);text-decoration:none;transition:color .2s,border-color .2s}
@@ -195,13 +198,13 @@ footer.gd-foot a:hover{color:var(--ink)}
   </nav>
 </div></header>
 <main>
-<section class="gd-head"><div class="gd-w">
+<section class="gd-head sin-toc"><div class="gd-w">
   <div class="miga"><a href="/es/blog/">Blog</a><span>/</span><span>Novedades</span></div>
   <h1>Vocals se suma al GFT Digital Innovation Lab de Barcelona</h1>
   <div class="gd-meta"><span class="pill"><b>Vocals</b></span><time datetime="2026-12-11">11 de diciembre de 2026</time><span>2 min de lectura</span></div>
   <figure class="gd-portada"><img src="/blog/img/gft-lab-es.webp" alt="Cai Felip, CEO de Vocals, presentando Vocals en el GFT Digital Innovation Lab de Barcelona" width="2000" height="1125" fetchpriority="high"></figure>
 </div></section>
-<div class="gd-w"><div class="gd-grid"><aside class="gd-toc" aria-hidden="true"></aside><article class="gd-art">
+<div class="gd-w"><div class="gd-grid sin-toc"><aside class="gd-toc" aria-hidden="true"></aside><article class="gd-art">
 <p class="gd-entrada">Vocals se incorpora como partner al GFT Digital Innovation Lab de Barcelona. Llegamos gracias a la colaboración de GFT con Tech Barcelona, junto a la startup Mimetik, y a partir de ahora las empresas que visiten el Lab podrán conocer de primera mano cómo funciona nuestro copiloto de voz para técnicos de mantenimiento.</p>
 <p>El Digital Innovation Lab es el espacio de GFT en Barcelona para conectar el talento del ecosistema emprendedor con el mundo empresarial. Allí las empresas pueden ver soluciones nuevas funcionando, hablar con los expertos de GFT y pensar cómo llevarlas a su negocio.</p>
 <p>GFT conoció a Vocals a través de su colaboración con Tech Barcelona, la asociación que impulsa el ecosistema tecnológico de la ciudad. De esa relación ha salido nuestra incorporación al Lab, que GFT <a href="https://www.linkedin.com/posts/gft-technologies-espana_digitalinnovationlab-innovaciaejn-barcelona-ugcPost-7529208227444510721-kR1j" target="_blank" rel="noopener">anunció en LinkedIn</a> junto a la de Mimetik.</p>
